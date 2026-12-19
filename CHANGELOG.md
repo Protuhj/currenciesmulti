@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file.
 
+## [12.1.1] - 2026-12-08
+
+### Added
+
+- Added a coin icon to the WoW AddOns list on all supported clients.
+
+### Changed
+
+- Updated the Retail interface to 120107 for WoW 12.1.7.
+
+## [12.1.0] - 2026-11-23
+
+### Added
+
+- Added **Bar Position**, **Move Right**, and **Move Left** menu options to the Gold tracker.
+
+### Fixed
+
+- Fixed the **Display on Right Side** option by using Titan Panel's button-side swap API.
+- Honored Elib's keepShown setting for menu buttons so the menu stays open while repositioning plugins.
+
 ## [12.0.0] - 2026-11-01
 
 ### Added
@@ -71,6 +92,7 @@ All notable changes to this project will be documented in this file.
 - Removed the corresponding obsolete localization entries and `.toc` references.
 - Removed obsolete currencies from the README.
 
+[12.1.0]: https://github.com/Canettieri/currenciesmulti/releases/tag/v12.1.0
 [12.0.0]: https://github.com/Canettieri/currenciesmulti/releases/tag/v12.0.0
 [11.13.1]: https://github.com/Canettieri/currenciesmulti/releases/tag/v11.13.1
 [11.13.0]: https://github.com/Canettieri/currenciesmulti/releases/tag/v11.13.0
